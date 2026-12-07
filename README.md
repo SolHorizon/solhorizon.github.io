@@ -4,7 +4,7 @@
 
 ### 👉 [📥 Download Latest Windows Release (.msi)](https://github.com/SolHorizon/SolHorizon/releases/latest) &nbsp;|&nbsp; [📖 Full Docs, Demo Video & VirusTotal Report on GitHub](https://github.com/SolHorizon/SolHorizon)
 
-![SolHorizon Dashboard](solhorizon.jpg)
+![SolHorizon Dashboard](SolHorizon.jpg)
 
 ---
 
