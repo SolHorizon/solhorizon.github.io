@@ -1,2 +1,22 @@
-# solhorizon.github.io
-Official website for SolHorizon — Free, non-custodial Windows desktop DEX scanner &amp; Gemini AI rotational bot for Solana.
+# 🚀 SolHorizon — Free Local Windows DEX Scanner & AI Rotational Bot for Solana
+
+**SolHorizon** is a 100% free, non-custodial Windows 10/11 (x64) desktop trading terminal for Solana DEX tokens (**PumpSwap, Raydium, Meteora**). It combines 60-second multi-DEX discovery, pre-buy **RugCheck** safety filtering, **Google Gemini AI** momentum scoring (`8–10/10`), and sub-second WebSocket exit tracking—running **100% locally on your own PC**.
+
+### 👉 [📥 Download Latest Windows Release (.msi)](https://github.com/SolHorizon/SolHorizon/releases/latest) &nbsp;|&nbsp; [📖 Full Docs, Demo Video & VirusTotal Report on GitHub](https://github.com/SolHorizon/SolHorizon)
+
+![SolHorizon Dashboard](solhorizon.jpg)
+
+---
+
+### ✨ Why Traders Use SolHorizon
+- **100% Local & Non-Custodial:** Zero external servers. API keys & burner wallet private keys stay encrypted locally on your PC via **Windows DPAPI**.
+- **Pre-Buy RugCheck Shield:** Automatically filters active Mint/Freeze authorities, unlocked LPs (`<90%`), concentrated holders (`>85%`), and abnormal FDV/Liquidity ratios before any swap runs.
+- **Google Gemini AI Scoring:** Enters only high-conviction `8–10/10` momentum setups.
+- **Automated Risk Management & Rent Reclaim:** Trailing Take-Profit, Breakeven Lock, Stop-Loss, Stagnant Eviction, plus automatic SPL / Token-2022 account closing (`~0.00204 SOL` reclaimed per trade).
+- **Risk-Free Paper Mode:** Test strategies with live market data and export Excel-ready CSV trade logs before using real SOL.
+
+---
+
+- **Official GitHub Repository:** https://github.com/SolHorizon/SolHorizon
+- **Official X (Twitter):** [@SolHorizonApp](https://x.com/SolHorizonApp)
+- **Support & Feedback:** solhorizonapp@proton.me
