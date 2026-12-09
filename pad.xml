@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Manual</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description, or PAD for short, is a data set that is used by shareware authors to disseminate information to anyone interested in their software products.</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>SolHorizon</Company_Name>
+    <City_Town>Belgrade</City_Town>
+    <Country>Serbia</Country>
+    <Company_WebSite_URL>https://solhorizon.github.io</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>SolHorizon</Author_First_Name>
+      <Author_Last_Name>Developer</Author_Last_Name>
+      <Author_Email>solhorizonapp@proton.me</Author_Email>
+      <Contact_First_Name>SolHorizon</Contact_First_Name>
+      <Contact_Last_Name>Support</Contact_Last_Name>
+      <Contact_Email>solhorizonapp@proton.me</Contact_Email>
+    </Contact_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>SolHorizon</Program_Name>
+    <Program_Version>1.0.1</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>05</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0</Program_Cost_Dollars>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>Public Beta</Program_Release_Status>
+    <Program_OS_Support>Win10,Win11,Windows 10,Windows 11 x64</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>Resolved .NET 10 JSON serialization issue in Gemini AI scoring and added native Windows x64 MSI installer.</Program_Change_Info>
+    <Program_System_Requirements>Windows 10 or Windows 11 (64-bit)</Program_System_Requirements>
+   <File_Info>
+      <File_Size_Bytes>95009280</File_Size_Bytes>
+      <File_Size_K>92783</File_Size_K>
+      <File_Size_MB>90.61</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>Solana, DEX scanner, crypto trading bot, RugCheck, Gemini AI, Jupiter aggregator, paper trading, Windows</Keywords>
+      <Char_Desc_45>Local Windows Solana DEX scanner and AI bot</Char_Desc_45>
+      <Char_Desc_80>Local-first Windows Solana DEX token scanner, rug filter, and AI trading bot.</Char_Desc_80>
+      <Char_Desc_250>SolHorizon is a free Windows 10/11 desktop app that scans Solana DEX pools, blocks rug risks via RugCheck, scores momentum with Google Gemini AI, and tracks exits via WebSockets. Test risk-free in Paper Mode or trade live with local DPAPI security.</Char_Desc_250>
+      <Char_Desc_2000>SolHorizon is a free, non-custodial Windows 10/11 (x64) desktop trading terminal for Solana DEX tokens (PumpSwap, Raydium, Raydium-CPMM, Meteora-DLMM, and Meteora-Pool). Running 100% locally on your PC with zero external backend servers, SolHorizon encrypts your API keys and burner wallet private key locally using Windows DPAPI. Key features include 60-second multi-DEX discovery, pre-buy RugCheck safety filtering (blocking active Mint/Freeze authorities, unlocked LPs, and concentrated top-10 holders), Google Gemini AI momentum scoring (entering only 8-10/10 setups), sub-second WebSocket vault tracking, Trailing Take-Profit, Breakeven Locks, Stop-Loss, Stagnant Rotation Eviction, automatic SPL/Token-2022 rent reclamation, and a risk-free Paper Mode simulator with Excel-ready CSV trade log exports.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://solhorizon.github.io</Application_Info_URL>
+      <Application_XML_File_URL>https://solhorizon.github.io/pad.xml</Application_XML_File_URL>
+     <Application_Screenshot_URL>https://solhorizon.github.io/SolHorizon.jpg</Application_Screenshot_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/SolHorizon/SolHorizon/releases/latest/download/SolHorizon-Setup.msi</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Freeware. May be freely distributed in unmodified form via software directories and download portals.</Distribution_Permissions>
+    <EULA>Included in installer.</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
