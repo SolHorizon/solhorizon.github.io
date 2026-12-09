@@ -2,7 +2,7 @@
 
 **SolHorizon** is a 100% free, non-custodial Windows 10/11 (x64) desktop trading terminal for Solana DEX tokens (**PumpSwap, Raydium, Meteora**). It combines 60-second multi-DEX discovery, pre-buy **RugCheck** safety filtering, **Google Gemini AI** momentum scoring (`8–10/10`), and sub-second WebSocket exit tracking—running **100% locally on your own PC**.
 
-### 👉 [📥 Download Latest Windows Release (.msi)](https://github.com/SolHorizon/SolHorizon/releases/latest) &nbsp;|&nbsp; [📖 Full Docs, Demo Video & VirusTotal Report on GitHub](https://github.com/SolHorizon/SolHorizon)
+### 👉 [📥 Download Latest Windows Release (.msi)](https://github.com/SolHorizon/SolHorizon/releases/latest/download/SolHorizon-Setup.msi) &nbsp;|&nbsp; [📖 Full Docs, Demo Video & VirusTotal Report on GitHub](https://github.com/SolHorizon/SolHorizon)
 
 ![SolHorizon Dashboard](SolHorizon.jpg)
 
