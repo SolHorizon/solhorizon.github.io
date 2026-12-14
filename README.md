@@ -17,6 +17,7 @@
 
 ---
 
-- **Official GitHub Repository:** https://github.com/SolHorizon/SolHorizon
-- **Official X (Twitter):** [@SolHorizonApp](https://x.com/SolHorizonApp)
-- **Support & Feedback:** solhorizonapp@proton.me
+- **Official GitHub Repository:** [https://github.com/SolHorizon/SolHorizon](https://github.com/SolHorizon/SolHorizon)
+- **Official X (Twitter):** [@SolHorizonApp](https://x.com)
+- **Support & Feedback:** [solhorizonapp@proton.me](mailto:solhorizonapp@proton.me)
+
