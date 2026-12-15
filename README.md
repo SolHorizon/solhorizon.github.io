@@ -21,3 +21,5 @@
 - **Official X (Twitter):** [@SolHorizonApp](https://x.com/SolHorizonApp)
 - **Support & Feedback:** [solhorizonapp@proton.me](mailto:solhorizonapp@proton.me)
 
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8c3a11bb2a44519ac36cddf54fcf8bb"}'></script><!-- End Cloudflare Web Analytics -->
