@@ -4,7 +4,7 @@
 
 ### 👉 [📥 Download Latest Windows Release (.msi)](https://github.com/SolHorizon/SolHorizon/releases/latest/download/SolHorizon-Setup.msi) &nbsp;|&nbsp; [📖 Full Docs, Demo Video & VirusTotal Report on GitHub](https://github.com/SolHorizon/SolHorizon)
 
-<video src="demo.mp4" autoplay loop muted playsinline controls poster="SolHorizon.jpg" style="width: 100%; border-radius: 6px; border: 1px solid #3C4250;"></video>
+<video src="demo.mp4" autoplay loop muted playsinline controls poster="solhorizon.jpg" style="width: 100%; border-radius: 6px; border: 1px solid #3C4250;"></video>
 
 ---
 
