@@ -19,23 +19,23 @@
       <Contact_Email>solhorizonapp@proton.me</Contact_Email>
     </Contact_Info>
   </Company_Info>
-  <Program_Info>
+    <Program_Info>
     <Program_Name>SolHorizon</Program_Name>
-    <Program_Version>1.0.2</Program_Version>
+    <Program_Version>1.1.0</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>13</Program_Release_Day>
+    <Program_Release_Day>16</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
     <Program_Release_Status>Public Beta</Program_Release_Status>
     <Program_OS_Support>Win10,Win11,Windows 10,Windows 11 x64</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>Redesigned Pre-Buy Screener into a 2-tier AI color-coded card layout with 1-click Mint address copy, true numeric column sorting, warm dark-gold UI theme, custom dark-mode dialogs, and thread-safe CSV exports.</Program_Change_Info>
+    <Program_Change_Info>Added Show Rejected (X) screener toggle with crimson BLOCKED cards, 4-tier priority Safety Status and Gemini AI score ranking (10/10 down to 1/10), Live Session Stats panel, persistent row selection and active sort preservation across live scans, double-click row launch to DEX Screener, and a pre-start Live SOL balance guard.</Program_Change_Info>
     <Program_System_Requirements>Windows 10 or Windows 11 (64-bit)</Program_System_Requirements>
    <File_Info>
-      <File_Size_Bytes>95012864</File_Size_Bytes>
-      <File_Size_K>92786</File_Size_K>
-      <File_Size_MB>90.61</File_Size_MB>
+      <File_Size_Bytes>95018496</File_Size_Bytes>
+      <File_Size_K>92792</File_Size_K>
+      <File_Size_MB>90.62</File_Size_MB>
     </File_Info>
   </Program_Info>
   <Program_Descriptions>
