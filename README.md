@@ -10,10 +10,11 @@
 
 ### ✨ Why Traders Use SolHorizon
 - **100% Local & Non-Custodial:** Zero external servers. API keys & burner wallet private keys stay encrypted locally on your PC via **Windows DPAPI**.
-- **Pre-Buy RugCheck Shield:** Automatically filters active Mint/Freeze authorities, unlocked LPs (`<90%`), concentrated holders (`>85%`), and abnormal FDV/Liquidity ratios before any swap runs.
-- **Google Gemini AI Scoring:** Enters only high-conviction `8–10/10` momentum setups.
-- **Automated Risk Management & Rent Reclaim:** Trailing Take-Profit, Breakeven Lock, Stop-Loss, Stagnant Eviction, plus automatic SPL / Token-2022 account closing (`~0.00204 SOL` reclaimed per trade).
-- **Risk-Free Paper Mode:** Test strategies with live market data and export Excel-ready CSV trade logs before using real SOL.
+- **Pre-Buy RugCheck Shield & Rejection Inspector:** Automatically filters active Mint/Freeze authorities, unlocked LPs (`<90%`), concentrated holders (`>85%`), and abnormal FDV/Liquidity ratios—plus toggle **Show Rejected (X)** to inspect blocked tokens with exact rejection reasons and zero extra API calls.
+- **Google Gemini AI Scoring:** Ranks `SAFE` setups from `10/10` down to `1/10` and enters only high-conviction `8–10/10` momentum setups.
+- **Automated Risk Management, Balance Guard & Rent Reclaim:** Trailing Take-Profit, Breakeven Lock, Stop-Loss, Stagnant Eviction, pre-start Live SOL balance verification, plus automatic SPL / Token-2022 account closing (`~0.00204 SOL` reclaimed per trade).
+- **Risk-Free Paper Mode & Live Session Stats:** Track real-time session PnL, win rate (`W/L`), best trade, and average hold time with live market data and export Excel-ready CSV trade logs before using real SOL.
+
 
 ---
 
