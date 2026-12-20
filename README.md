@@ -1,6 +1,6 @@
 # 🚀 SolHorizon — Free Local Windows DEX Scanner & AI Rotational Bot for Solana
 
-**SolHorizon** is a 100% free, non-custodial Windows 10/11 (x64) desktop trading terminal for Solana DEX tokens (**PumpSwap, Raydium, Meteora**). It combines 60-second multi-DEX discovery, pre-buy **RugCheck** safety filtering, **Google Gemini AI** momentum scoring (`8–10/10`), and sub-second WebSocket exit tracking—running **100% locally on your own PC**.
+**SolHorizon** is a 100% free, non-custodial Windows 10/11 (x64) desktop trading terminal for Solana DEX tokens (**PumpSwap, Raydium, Meteora**). It combines a 12-second 0-CU multi-DEX discovery radar, pre-buy **RugCheck** safety filtering, **Google Gemini AI** momentum scoring (`8–10/10`), and sub-second WebSocket exit tracking—running **100% locally on your own PC**.
 
 ### 👉 [📥 Download Latest Windows Release (.msi)](https://github.com/SolHorizon/SolHorizon/releases/latest/download/SolHorizon-Setup.msi) &nbsp;|&nbsp; [📖 Full Docs, Demo Video & VirusTotal Report on GitHub](https://github.com/SolHorizon/SolHorizon)
 
@@ -9,11 +9,12 @@
 ---
 
 ### ✨ Why Traders Use SolHorizon
-- **🤖 Interactive AI Robot Co-Pilot & Leftward Holo-HUD:** Click the robot's chest monitor to project a leftward holographic HUD (`🔑 API & Wallet Settings`, `⚙ Trading & Strategy`, `📖 Guide & Docs`, `📊 Export Trade CSV`, and `🚀 IGNITE ENGINES`) over a seamless synthwave ocean backdrop—complete with custom sci-fi audio cues, live telemetry & session stats holograms, and profit celebration animations.
+- **🤖 Cursor-Tracking AI Robot Co-Pilot & Alien Holo-Glass Terminal:** The articulated robot co-pilot's head and glowing cyan eyes smoothly track your cursor across the window. Click his chest monitor to project a unified alien holo-glass HUD (`🔑 API & Wallet Settings`, `⚙ Trading & Strategy`, `📖 Guide & Docs`, `📊 Export Trade CSV`, and `🚀 IGNITE ENGINES`) featuring a sweeping laser scanline, custom plasma toggles, reactor radio selectors, 16 sci-fi audio cues, and a toggleable **`🔍 OPTIC` Magnifier Lens** (`1.30x`–`3.00x` scroll-wheel zoom).
+- **📡 12-Second 0-CU Multi-Feed Discovery & 4-DEX Radar Rotation:** Scans DEX Screener live profiles, boosts, and rotating organic Solana pair searches across **SOLANA, PUMPSWAP, RAYDIUM, and METEORA** every 12 seconds using zero Alchemy RPC Compute Units—with a pulsing **`📡` Active Radar Badge** in Live Bot Telemetry.
 - **🔒 100% Local & Non-Custodial:** Zero external servers. API keys & burner wallet private keys stay encrypted locally on your PC via **Windows DPAPI**.
-- **🛡️ Pre-Buy RugCheck Shield & Rejection Inspector:** Automatically filters active Mint/Freeze authorities, unlocked LPs (`<90%`), concentrated holders (`>85%`), and abnormal FDV/Liquidity ratios—plus toggle **Show Rejected (X)** to inspect blocked tokens with exact rejection reasons and zero extra API calls.
-- **🧠 Google Gemini AI Scoring:** Ranks `SAFE` setups from `10/10` down to `1/10` and enters only high-conviction `8–10/10` momentum setups.
-- **🎯 Automated Risk Management, Balance Guard & Rent Reclaim:** Trailing Take-Profit, Breakeven Lock, Stop-Loss, Stagnant Eviction, pre-start Live SOL balance verification, plus automatic SPL / Token-2022 account closing (`~0.00204 SOL` reclaimed per trade).
+- **🛡️ Pre-Buy RugCheck Shield, 2nd-Chance Re-Checks & Rejection Inspector:** Automatically filters active Mint/Freeze authorities, unlocked LPs (`<90%`), concentrated holders (`>85%`), and abnormal FDV/Liquidity ratios—with automatic 2nd-chance re-checks for early launches and a **Show Rejected (X)** inspector with zero extra API calls.
+- **🧠 Google Gemini AI Scoring & Near-Miss Re-Grading:** Ranks `SAFE` setups from `10/10` down to `1/10` synced to your strategy thresholds, enters high-conviction `8–10/10` momentum setups, and optionally gives `6–7/10` near-miss skips one follow-up AI check after your cool-off timer.
+- **🎯 Customizable Slippage, Multi-Wave Re-Entry & Rent Reclaim:** Customize Buy/Sell Slippage, Priority Fee, Max Trades/Token (`+ Unlimited`), Re-Entry Cool-Off, Trailing Take-Profit, Breakeven Lock, Stop-Loss, and Stagnant Eviction—plus automatic SPL / Token-2022 account closing (`~0.00204 SOL` reclaimed per trade).
 - **🧪 Risk-Free Paper Mode & Live Session Stats:** Track real-time session PnL, win rate (`W/L`), best trade, and average hold time with live market data and export Excel-ready CSV trade logs before using real SOL.
 
 ---
