@@ -33,14 +33,11 @@
   const rawRef = (params.get("ref") || "").trim().toUpperCase().replace(/[^A-Z0-9_-]/g, "");
   if (!rawRef || rawRef.length < 3 || rawRef.length > 32) return;
 
-  const targetFilename = "SolHorizon-Setup-" + rawRef + ".msi";
-  const msiLinks = Array.from(document.querySelectorAll('a[href*="SolHorizon-Setup.msi"]'));
-
-  msiLinks.forEach(function (link) {
-    const baseUrl = link.href.split("?")[0];
-    link.href = baseUrl + "?response-content-disposition=" + encodeURIComponent('attachment; filename="' + targetFilename + '"');
-    link.setAttribute("download", targetFilename);
+  const workerUrl = "https://solhorizon-dl." + "solhorizonapp.workers.dev/?ref=" + encodeURIComponent(rawRef);
+  document.querySelectorAll('a[href*="SolHorizon-Setup.msi"]').forEach(function (link) {
+    link.href = workerUrl;
   });
 })();
 </script>
+
 
