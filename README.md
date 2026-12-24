@@ -26,3 +26,40 @@
 
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f8c3a11bb2a44519ac36cddf54fcf8bb"}'></script><!-- End Cloudflare Web Analytics -->
+
+<script>
+(function () {
+  const params = new URLSearchParams(window.location.search);
+  const rawRef = (params.get("ref") || "").trim().toUpperCase().replace(/[^A-Z0-9_-]/g, "");
+  if (!rawRef || rawRef.length < 3 || rawRef.length > 32) return;
+
+  const targetFilename = "SolHorizon-Setup-" + rawRef + ".msi";
+  const msiLinks = Array.from(document.querySelectorAll('a[href*="SolHorizon-Setup.msi"]'));
+
+  msiLinks.forEach(function (link) {
+    link.addEventListener("click", async function (e) {
+      e.preventDefault();
+      const origText = link.textContent;
+      link.textContent = "⏳ Preparing Windows Installer...";
+      try {
+        const res = await fetch(link.href);
+        if (!res.ok) throw new Error("Fetch failed");
+        const blob = await res.blob();
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = blobUrl;
+        a.download = targetFilename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(blobUrl); }, 15000);
+      } catch (err) {
+        window.location.href = link.href;
+      } finally {
+        link.textContent = origText;
+      }
+    });
+  });
+})();
+</script>
+
