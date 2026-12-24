@@ -37,28 +37,9 @@
   const msiLinks = Array.from(document.querySelectorAll('a[href*="SolHorizon-Setup.msi"]'));
 
   msiLinks.forEach(function (link) {
-    link.addEventListener("click", async function (e) {
-      e.preventDefault();
-      const origText = link.textContent;
-      link.textContent = "⏳ Preparing Windows Installer...";
-      try {
-        const res = await fetch(link.href);
-        if (!res.ok) throw new Error("Fetch failed");
-        const blob = await res.blob();
-        const blobUrl = URL.createObjectURL(blob);
-        const a = document.createElement("a");
-        a.href = blobUrl;
-        a.download = targetFilename;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        setTimeout(function () { URL.revokeObjectURL(blobUrl); }, 15000);
-      } catch (err) {
-        window.location.href = link.href;
-      } finally {
-        link.textContent = origText;
-      }
-    });
+    const baseUrl = link.href.split("?")[0];
+    link.href = baseUrl + "?response-content-disposition=" + encodeURIComponent('attachment; filename="' + targetFilename + '"');
+    link.setAttribute("download", targetFilename);
   });
 })();
 </script>
