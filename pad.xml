@@ -21,21 +21,21 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>SolHorizon</Program_Name>
-    <Program_Version>1.2.1</Program_Version>
+    <Program_Version>1.2.2</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>22</Program_Release_Day>
+    <Program_Release_Day>24</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
     <Program_Release_Status>Public Beta</Program_Release_Status>
     <Program_OS_Support>Win10,Win11,Windows 10,Windows 11 x64</Program_OS_Support>
     <Program_Language>English</Program_Language>
-    <Program_Change_Info>Added an Allowed Quote Pairs selector (SOL + USDC Pairs default) to block high-slippage wrapped BTC and exotic multi-hop quote tokens, a live-animated cosmic startup brand logo with automatic GitHub Releases update detection and 1-click website redirect, an in-app holographic What's New release history viewer synced directly with GitHub CHANGELOG.md, safer default liquidity ($8,000) and momentum/slippage thresholds, and an expanded beginner-friendly Knowledge Matrix.</Program_Change_Info>
+    <Program_Change_Info>Added the Partner &amp; Referral Program (Refer &amp; Earn wSOL) with an animated horizon skiff, on-chain Wrapped SOL (wSOL) account verification, DPAPI-saved creator profiles, 1-click applications, zero-code installer attribution, and automated 33.3% instant on-chain wSOL payouts (1 of every 3 Live SOL sells via Jupiter), plus automatic wSOL account preservation during Reclaim Rent sweeps and Chapter 7 Partner &amp; Referrals documentation.</Program_Change_Info>
     <Program_System_Requirements>Windows 10 or Windows 11 (64-bit)</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>96816128</File_Size_Bytes>
-      <File_Size_K>94547</File_Size_K>
-      <File_Size_MB>92.33</File_Size_MB>
+      <File_Size_Bytes>96830976</File_Size_Bytes>
+      <File_Size_K>94562</File_Size_K>
+      <File_Size_MB>92.35</File_Size_MB>
     </File_Info>
   </Program_Info>
    <Program_Descriptions>
@@ -44,7 +44,7 @@
       <Char_Desc_45>Local Windows Solana DEX trading bot &amp; AI</Char_Desc_45>
       <Char_Desc_80>Local-first Windows Solana DEX trading bot, rug filter, and AI token scanner.</Char_Desc_80>
       <Char_Desc_250>SolHorizon is a free Windows 10/11 desktop trading bot featuring a cursor-tracking AI robot co-pilot, alien holo-glass terminal, Optic Magnifier, 12-second 0-CU 4-DEX radar, quote-pair &amp; RugCheck shield, Gemini AI scoring, and DPAPI security.</Char_Desc_250>
-      <Char_Desc_2000>SolHorizon is a free, non-custodial Windows 10/11 (x64) desktop trading bot for Solana DEX tokens (PumpSwap, Raydium, and Meteora). Running 100% locally on your PC with zero external backend servers, SolHorizon encrypts your API keys and burner wallet private key locally using Windows DPAPI. Key features include a live-animated cosmic startup brand logo with automatic GitHub update detection, an in-app holographic What's New release history viewer synced with GitHub, a cursor-tracking AI Robot Co-Pilot with a unified alien holo-glass terminal, sweeping laser scanlines, an interactive toggleable Optic Magnifier lens with scroll-wheel zoom, 16 sci-fi audio cues, downward Live Bot Telemetry (with an active DEX radar badge) and Session Stats holograms, a 12-second 0-CU multi-feed discovery engine, pre-buy RugCheck, Allowed Quote Pairs (SOL + USDC Pairs default), and momentum safety filtering with automated 2nd-chance re-checks and a Show Rejected (X) inspector, Google Gemini AI momentum scoring (entering only 8-10/10 setups with optional near-miss re-grading), 16 customizable slippage, filter, and multi-wave re-entry controls, sub-second WebSocket vault tracking, Trailing Take-Profit, Breakeven Locks, Stop-Loss, Stagnant Rotation Eviction, automatic SPL/Token-2022 rent reclamation, and a risk-free Paper Mode simulator with Excel-ready CSV trade log exports.</Char_Desc_2000>
+     <Char_Desc_2000>SolHorizon is a free, non-custodial Windows 10/11 (x64) desktop trading bot for Solana DEX tokens (PumpSwap, Raydium, and Meteora). Running 100% locally on your PC with zero external backend servers, SolHorizon encrypts your API keys and burner wallet private key locally using Windows DPAPI. Key features include an on-chain Partner &amp; Referral Program (33.3% instant on-chain wSOL payouts via Jupiter with zero-code auto-attribution and an in-app HoloReferralView terminal), a live-animated cosmic startup brand logo with automatic GitHub update detection, an in-app holographic What's New release history viewer synced with GitHub, a cursor-tracking AI Robot Co-Pilot with a unified alien holo-glass terminal, sweeping laser scanlines, an interactive toggleable Optic Magnifier lens with scroll-wheel zoom, 16 sci-fi audio cues, downward Live Bot Telemetry (with an active DEX radar badge) and Session Stats holograms, a 12-second 0-CU multi-feed discovery engine, pre-buy RugCheck, Allowed Quote Pairs (SOL + USDC Pairs default), and momentum safety filtering with automated 2nd-chance re-checks and a Show Rejected (X) inspector, Google Gemini AI momentum scoring (entering only 8-10/10 setups with optional near-miss re-grading), 16 customizable slippage, filter, and multi-wave re-entry controls, sub-second WebSocket vault tracking, Trailing Take-Profit, Breakeven Locks, Stop-Loss, Stagnant Rotation Eviction, wSOL-safe SPL/Token-2022 rent reclamation, and a risk-free Paper Mode simulator with Excel-ready CSV trade log exports.</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
