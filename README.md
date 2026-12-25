@@ -6,7 +6,7 @@
 
 
 > 🔓 **New in `v1.2.3` — Open-Source Security Core (`SolHorizon.Core.dll`) & SHA-256 Tamper Lock!**  
-> All local Windows DPAPI encryption, wallet key handling, Jupiter swap routing/signing, rent reclamation, and RugCheck/DEX verification code is now **100% open source** on GitHub, built automatically by **[GitHub Actions Build #7](https://github.com/SolHorizon/SolHorizon/actions/runs/51705836308)** (`SHA-256: E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`), and locked at runtime inside `SolHorizon.exe`!  
+> All local Windows DPAPI encryption, wallet key handling, Jupiter swap routing/signing, rent reclamation, and RugCheck/DEX verification code is now **100% open source** on GitHub, built automatically by **[GitHub Actions Build #8 (SLSA & SBOM Attested)](https://github.com/SolHorizon/SolHorizon/actions/runs/51782570103)** (`SHA-256: E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`), and locked at runtime inside `SolHorizon.exe`!  
 > 🤝 **Partner & Referral Program (`33.3%` Instant On-Chain wSOL):** Share your personalized link (`https://solhorizon.github.io/?ref=YOUR_CODE`) and earn **1 of every 3 Live SOL sell fees (`33.3%`)** automatically on-chain in `wSOL` via Jupiter—open SolHorizon and click **`⛵ REFER & EARN wSOL`** to apply in 60 seconds!
 
 
